@@ -1,7 +1,5 @@
-# CCT010 · 中国近现代史纲要
+# CCT010
 
-## 复习示例
+Outline of Modern Chinese History
 
-复习一个历史事件时，先标出其前因、当时参与者可以作出的选择，以及后续影响。写答案时，用一项具体史实解释因果关系，再检查是否把后来才发生的事写成了原因。
-
-[返回 DMT 课程索引](https://github.com/Ziyuhua25/XJTLU-DMT-Study-Archive)
+[DMT course index](https://github.com/Ziyuhua25/XJTLU-DMT-Study-Archive)
